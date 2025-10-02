@@ -1,0 +1,5 @@
+/home/teknikprogrammet/Dokument/GitHub/ovningsuppgift/obj/Debug/net9.0/ovningsuppgift.GeneratedMSBuildEditorConfig.editorconfig
+/home/teknikprogrammet/Dokument/GitHub/ovningsuppgift/obj/Debug/net9.0/ovningsuppgift.AssemblyInfoInputs.cache
+/home/teknikprogrammet/Dokument/GitHub/ovningsuppgift/obj/Debug/net9.0/ovningsuppgift.AssemblyInfo.cs
+/home/teknikprogrammet/Dokument/GitHub/ovningsuppgift/obj/Debug/net9.0/ovningsuppgift.csproj.CoreCompileInputs.cache
+/home/teknikprogrammet/Dokument/GitHub/ovningsuppgift/obj/Debug/net9.0/ovningsuppgift.sourcelink.json
