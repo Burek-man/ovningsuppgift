@@ -14,12 +14,32 @@ foreach (string letter in stack)
 */
 
 
-/*
-Stack<string> stack = new Stack<string>();
-string input = "[()]{}{[()()]()}";
-foreach (char letter in input) ;
+
+string input1 = "[()]{}{[()()]()}";
+string input2 = "[(])";
+
+Stack<char> stack = new Stack<char>();
+
+foreach (char c in input1) ;
 {
-    Console.WriteLine(input);
+    if (c == "(" || c == "[" || c == "{")
+    {
+        stack.Push(c);
+    }
+    else
+    {
+        if (stack.Count == 0) { stack.Push(c); break; }
+        char top = stack.Peek();
+
+    }
+
 }
-*/
+
+
+
+
+
+
+Stack<string> stack = new Stack<string>();
+
 
