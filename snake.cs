@@ -20,17 +20,22 @@ string input2 = "[(])";
 
 Stack<char> stack = new Stack<char>();
 
-foreach (char c in input1) ;
+foreach (char c in input1)
 {
-    if (c == "(" || c == "[" || c == "{")
+    if (c == '(' || c == '[' || c == '{')
     {
         stack.Push(c);
     }
     else
     {
-        if (stack.Count == 0) { stack.Push(c); break; }
-        char top = stack.Peek();
-
+        if (stack.Count == 0) { break; }
+        char top = stack.Pop();
+        if ((top == '(' && c == ')') ||
+            (top == '[' && c == ']') ||
+            (top == '{' && c == '}'))
+        {
+            
+        }
     }
 
 }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ovningsuppgift")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+042684a7cfbf9e3c3649b9da63e12dbd4c7d6e4b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+12962524c1283d2608ba3f76ee3569550ff29897")]
 [assembly: System.Reflection.AssemblyProductAttribute("ovningsuppgift")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ovningsuppgift")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
